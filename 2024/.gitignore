@@ -1,0 +1,12 @@
+# ignore the puzzle inputs
+
+*/test*.txt
+*/input.txt
+
+# ignore whatever language I'm using
+
+# executable
+*/work
+*/__pycache__/
+*/*.dSYM/
+*/*.class
