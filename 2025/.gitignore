@@ -1,0 +1,9 @@
+.DS_Store/
+build/
+
+.ccls
+.ccls-cache/
+template.cc
+
+sample.txt
+input.txt
