@@ -1,0 +1,4 @@
+inputs/
+.clj-kondo/
+.lsp/
+.nrepl-port
