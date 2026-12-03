@@ -1,2 +1,6 @@
+.DS_Store
+*.dSYM/
+
+samples/
 sample.txt
 input.txt
