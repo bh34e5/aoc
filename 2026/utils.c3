@@ -40,6 +40,7 @@ fn char? parse_char(String input) {
 }
 
 macro void? @entry(String[] args; @body(DayPart part, char[] input, sz* res)) {
+	args = args[1..]; // skip program name
 	if (args.len > 3) {
 		return INVALID_INPUT~;
 	}

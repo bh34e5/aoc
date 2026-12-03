@@ -100,7 +100,7 @@ macro sz part_two(char[] contents) {
 }
 
 fn void main(String[] args) {
-	utils::@entry(args[1..]; DayPart part, char[] contents, sz* res) {
+	utils::@entry(args; DayPart part, char[] contents, sz* res) {
 		switch (part) {
 		case PART_ONE:
 			*res = part_one(contents);
